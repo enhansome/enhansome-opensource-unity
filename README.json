@@ -21,7 +21,7 @@
                 "open_issues": 40,
                 "owner": "in0finite",
                 "repo": "SanAndreasUnity",
-                "stars": 2718,
+                "stars": 2720,
                 "topics": [
                   "game-engine",
                   "gta",
@@ -167,7 +167,7 @@
                 "open_issues": 11,
                 "owner": "PokemonUnity",
                 "repo": "PokemonUnity",
-                "stars": 2046,
+                "stars": 2045,
                 "topics": [
                   "legacy",
                   "pokemon",
@@ -189,8 +189,8 @@
                 "id": 101340763,
                 "language": "C#",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-27T21:53:42Z",
-                "open_issues": 59,
+                "last_commit": "2026-11-28T21:26:59Z",
+                "open_issues": 58,
                 "owner": "finol-digital",
                 "repo": "Card-Game-Simulator",
                 "stars": 441,
@@ -525,7 +525,7 @@
                 "open_issues": 18,
                 "owner": "Armour",
                 "repo": "Multiplayer-FPS",
-                "stars": 1269,
+                "stars": 1270,
                 "topics": [
                   "fps",
                   "fps-game",
@@ -592,8 +592,8 @@
             "id": 333158293,
             "language": "C#",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T10:01:34Z",
-            "open_issues": 102,
+            "last_commit": "2026-11-28T07:55:28Z",
+            "open_issues": 104,
             "owner": "icosa-foundation",
             "repo": "open-brush",
             "stars": 1149,
@@ -903,7 +903,7 @@
                 "open_issues": 26,
                 "owner": "Unity-Technologies",
                 "repo": "ml-agents",
-                "stars": 19905,
+                "stars": 19913,
                 "topics": [
                   "deep-learning",
                   "deep-reinforcement-learning",
@@ -1126,7 +1126,7 @@
                 "open_issues": 12,
                 "owner": "ashblue",
                 "repo": "fluid-behavior-tree",
-                "stars": 1189,
+                "stars": 1190,
                 "topics": [
                   "ai",
                   "behavior-tree",
@@ -1411,7 +1411,7 @@
                 "open_issues": 35,
                 "owner": "Yuan-ManX",
                 "repo": "ai-game-devtools",
-                "stars": 1400,
+                "stars": 1401,
                 "topics": [
                   "ai-agents",
                   "ai-game-development",
@@ -1869,7 +1869,7 @@
                 "open_issues": 10,
                 "owner": "yasirkula",
                 "repo": "UnityIngameDebugConsole",
-                "stars": 2756,
+                "stars": 2757,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:59:41.765Z"
@@ -2400,7 +2400,7 @@
                 "open_issues": 34,
                 "owner": "annulusgames",
                 "repo": "Alchemy",
-                "stars": 1405,
+                "stars": 1406,
                 "topics": [
                   "editor-extension",
                   "hierarchy",
@@ -2876,7 +2876,7 @@
                 "open_issues": 81,
                 "owner": "wave-harmonic",
                 "repo": "crest",
-                "stars": 3954,
+                "stars": 3955,
                 "topics": [
                   "displacement-texture",
                   "ocean",
@@ -2904,7 +2904,7 @@
                 "open_issues": 6,
                 "owner": "keijiro",
                 "repo": "KinoGlitch",
-                "stars": 2830,
+                "stars": 2831,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:59:41.765Z"
@@ -2925,7 +2925,7 @@
                 "open_issues": 8,
                 "owner": "FreyaHolmer",
                 "repo": "ShaderForge",
-                "stars": 2789,
+                "stars": 2788,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:59:41.765Z"
@@ -3276,7 +3276,7 @@
                 "open_issues": 1,
                 "owner": "TheMasonX",
                 "repo": "UnityPCSS",
-                "stars": 787,
+                "stars": 788,
                 "topics": [
                   "graphics",
                   "pcss",
@@ -3732,7 +3732,7 @@
                 "language": "C#",
                 "license": "GPL-2.0",
                 "last_commit": "2022-06-23T22:41:46Z",
-                "open_issues": 4,
+                "open_issues": 3,
                 "owner": "radiatoryang",
                 "repo": "hedera",
                 "stars": 815,
@@ -3856,7 +3856,7 @@
                 "open_issues": 10,
                 "owner": "liangxiegame",
                 "repo": "QFramework",
-                "stars": 5630,
+                "stars": 5631,
                 "topics": [
                   "frameworks",
                   "game-dev",
@@ -4696,7 +4696,7 @@
                 "open_issues": 27,
                 "owner": "SlightlyMad",
                 "repo": "VolumetricLights",
-                "stars": 2113,
+                "stars": 2112,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:59:41.765Z"
@@ -4819,7 +4819,7 @@
                 "open_issues": 289,
                 "owner": "Tencent",
                 "repo": "xLua",
-                "stars": 10234,
+                "stars": 10235,
                 "topics": [
                   "csharp",
                   "lua",
@@ -5089,8 +5089,8 @@
                 "id": 14933768,
                 "language": "C#",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T18:25:44Z",
-                "open_issues": 184,
+                "last_commit": "2026-11-28T16:28:11Z",
+                "open_issues": 186,
                 "owner": "googleads",
                 "repo": "googleads-mobile-unity",
                 "stars": 1556,
@@ -5126,7 +5126,7 @@
                 "open_issues": 121,
                 "owner": "heroiclabs",
                 "repo": "nakama",
-                "stars": 13790,
+                "stars": 13789,
                 "topics": [
                   "backend",
                   "cpp",
@@ -5168,7 +5168,7 @@
                 "open_issues": 87,
                 "owner": "egametang",
                 "repo": "ET",
-                "stars": 9967,
+                "stars": 9968,
                 "topics": [
                   "actor",
                   "c-sharp",
@@ -5224,7 +5224,7 @@
                 "open_issues": 5,
                 "owner": "Cysharp",
                 "repo": "MagicOnion",
-                "stars": 4463,
+                "stars": 4464,
                 "topics": [
                   "c-sharp",
                   "grpc",
@@ -5280,7 +5280,7 @@
                 "open_issues": 177,
                 "owner": "rlabrecque",
                 "repo": "Steamworks.NET",
-                "stars": 3661,
+                "stars": 3663,
                 "topics": [
                   "c-sharp",
                   "steamworks",
@@ -5301,11 +5301,11 @@
                 "id": 49737156,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-26T09:13:02Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-28T20:31:43Z",
+                "open_issues": 6,
                 "owner": "RevenantX",
                 "repo": "LiteNetLib",
-                "stars": 3646,
+                "stars": 3647,
                 "topics": [
                   "cross-platform",
                   "csharp",
@@ -5366,10 +5366,10 @@
                 "language": "C#",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-18T07:41:38Z",
-                "open_issues": 43,
+                "open_issues": 46,
                 "owner": "FirstGearGames",
                 "repo": "FishNet",
-                "stars": 2095,
+                "stars": 2096,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:59:41.765Z"
@@ -6094,7 +6094,7 @@
                 "open_issues": 14,
                 "owner": "Syomus",
                 "repo": "ProceduralToolkit",
-                "stars": 2922,
+                "stars": 2924,
                 "topics": [
                   "c-sharp",
                   "pcg",
@@ -6498,7 +6498,7 @@
                 "open_issues": 3,
                 "owner": "YarnSpinnerTool",
                 "repo": "YarnSpinner",
-                "stars": 2884,
+                "stars": 2886,
                 "topics": [
                   "dialogue",
                   "dialogue-manager",
@@ -6857,7 +6857,7 @@
                 "open_issues": 50,
                 "owner": "annulusgames",
                 "repo": "LitMotion",
-                "stars": 2373,
+                "stars": 2374,
                 "topics": [
                   "animation",
                   "dots",
@@ -7342,7 +7342,7 @@
                 "open_issues": 10,
                 "owner": "MdIqubal",
                 "repo": "Recyclable-Scroll-Rect",
-                "stars": 601,
+                "stars": 602,
                 "topics": [
                   "unity",
                   "unity3d"
@@ -7779,7 +7779,7 @@
                 "open_issues": 1,
                 "owner": "Cysharp",
                 "repo": "ZLinq",
-                "stars": 5324,
+                "stars": 5325,
                 "topics": [
                   "c-sharp",
                   "linq",
@@ -7804,7 +7804,7 @@
                 "open_issues": 133,
                 "owner": "dbrizov",
                 "repo": "NaughtyAttributes",
-                "stars": 5235,
+                "stars": 5236,
                 "topics": [
                   "attributes",
                   "extension",
@@ -9277,7 +9277,7 @@
                 "open_issues": 6,
                 "owner": "microsoft",
                 "repo": "MixedRealityToolkit-Unity",
-                "stars": 6077,
+                "stars": 6076,
                 "topics": [
                   "hololens",
                   "holotoolkit",
@@ -9483,7 +9483,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:20:18.558Z",
+    "last_updated": "2026-11-28T22:05:36.641Z",
     "original_repository_info": {
       "archived": false,
       "description": "a list of curated opensource Unity packages for future proof Game Developers",
